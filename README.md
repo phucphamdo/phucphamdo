@@ -23,7 +23,17 @@ My work spans the complete hardware–software engineering stack: **Verilog HDL 
 
 <img src="./assets/section-divider.svg" width="100%" alt="PCB Bus Divider" />
 
-## `02 //` Silicon-to-Firmware Competency Stack
+## `02 //` Live Hardware & Cyber-Physical System Simulations
+
+<div align="center">
+  <img src="./assets/alu-pipeline-anim.svg" width="100%" alt="Live 32-Bit RISC Datapath & 15-Opcode ALU Cycle-Accurate Execution" />
+  <br/><br/>
+  <img src="./assets/robot-car-kalman-anim.svg" width="100%" alt="Live Dual-STM32 Kalman IMU Sensor Fusion & 4WD Adaptive Curvature Robot Control" />
+</div>
+
+<img src="./assets/section-divider.svg" width="100%" alt="PCB Bus Divider" />
+
+## `03 //` Silicon-to-Firmware Competency Stack
 
 <div align="center">
   <img src="./assets/ce-architecture.svg" width="100%" alt="4-Pillar Computer Engineering Competency Stack" />
@@ -40,7 +50,7 @@ My work spans the complete hardware–software engineering stack: **Verilog HDL 
 
 <img src="./assets/section-divider.svg" width="100%" alt="PCB Bus Divider" />
 
-## `03 //` Flagship Engineering Projects
+## `04 //` Flagship Engineering Projects
 
 | Flagship Repository | Engineering Pillar | Architecture, Verification & Quantitative Metrics | Core Stack |
 | :--- | :--- | :--- | :--- |
