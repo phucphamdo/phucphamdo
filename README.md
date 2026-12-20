@@ -5,7 +5,7 @@
 
   [![Institution](https://img.shields.io/badge/HCMUT_(VNU--HCM)-Computer_Engineering-0284C7?style=flat-square&logo=academia&logoColor=white)](https://hcmut.edu.vn)
   [![Research Lab](https://img.shields.io/badge/Lab-Machine_Learning_%26_IoT_(MLIoT)-059669?style=flat-square&logo=raspberrypi&logoColor=white)](https://github.com/phucphamdo)
-  [![Focus](https://img.shields.io/badge/Focus-RTL_%2F_FPGA_%7C_Embedded_MCU_%7C_Circuit_EDA-D97706?style=flat-square&logo=stmicroelectronics&logoColor=white)](https://github.com/phucphamdo)
+  [![Focus](https://img.shields.io/badge/Focus-RTL_%2F_FPGA_%7C_RF_PCB_%7C_Embedded_MCU_%7C_SPICE_EDA-D97706?style=flat-square&logo=stmicroelectronics&logoColor=white)](https://github.com/phucphamdo)
   [![Academic Email](https://img.shields.io/badge/Email-phuc.phamdo2510%40hcmut.edu.vn-7C3AED?style=flat-square&logo=gmail&logoColor=white)](mailto:phuc.phamdo2510@hcmut.edu.vn)
 </div>
 
@@ -15,52 +15,46 @@
 
 I am **Phạm Đỗ Hồng Phúc**, an undergraduate **Computer Engineering** student at the **Faculty of Computer Science and Engineering, Ho Chi Minh City University of Technology (HCMUT – VNU-HCM)**, and a member of the **Machine Learning & IoT Lab (MLIoT Lab)**.
 
-My engineering work focuses on bridging **silicon/digital hardware** and **deterministic embedded software**—spanning **Verilog HDL RTL microprocessor & ALU design** synthesized on **Xilinx Artix-7 FPGA (`Vivado`)**, analog/semiconductor circuit verification in **LTspice/PSpice & Altium Designer**, register-level bare-metal firmware on **ARM Cortex-M3 (`STM32F103`)**, and real-time sensor fusion (**Kalman Filtering**, **6-DoF IMU kinematics**, **Finite State Machines**).
+My work spans the complete hardware–software engineering stack: **Verilog HDL RTL microprocessor & ALU design** synthesized on **Xilinx Artix-7 FPGA**, **2.4 GHz RF & multi-layer PCB hardware design** in **Altium Designer** (cross-verified via 2D finite-difference electromagnetic solvers on **Nordic `nRF54L15`**), **register-level & RTOS embedded firmware** (**ARM Cortex-M3/M33**, **STM32**, **Zephyr / nRF Connect SDK**), **real-time Kalman sensor fusion**, and **analog/semiconductor SPICE circuit modeling** (**LTspice / PSpice**).
 
 - **Academic Affiliation:** Faculty of Computer Science & Engineering, HCMUT (VNU-HCM)
 - **Research & Engineering Group:** Machine Learning & IoT Lab (MLIoT Lab — HCMUT)
-- **Core Interests:** Digital IC / RTL Design (`Verilog HDL`, `FPGA`, `RISC Microarchitecture`) · Bare-Metal Embedded Firmware (`ARM Cortex-M`, `CMSIS`, `I2C/UART/PWM`) · Analog/Electronic EDA (`LTspice`, `Altium`) · Real-Time Control & Edge ML
 - **Contact:** [`phuc.phamdo2510@hcmut.edu.vn`](mailto:phuc.phamdo2510@hcmut.edu.vn) · [`phucphamdo@gmail.com`](mailto:phucphamdo@gmail.com)
 
 <img src="./assets/section-divider.svg" width="100%" alt="PCB Bus Divider" />
 
-## `02 //` Silicon-to-Algorithm Competency Stack
+## `02 //` Silicon-to-Firmware Competency Stack
 
 <div align="center">
-  <img src="./assets/ce-architecture.svg" width="100%" alt="4-Layer Computer Engineering Competency Stack" />
+  <img src="./assets/ce-architecture.svg" width="100%" alt="4-Pillar Computer Engineering Competency Stack" />
 </div>
 
 <br/>
 
-| Engineering Layer | Technologies, Architectures & Verification Tools |
+| Engineering Domain | Technologies, Architectures & Verification Tools |
 | :--- | :--- |
-| **Digital RTL & FPGA** | ![Verilog](https://img.shields.io/badge/Verilog_HDL_(IEEE_1364)-0284C7?style=flat-square) ![Vivado](https://img.shields.io/badge/Xilinx_Vivado_(Artix--7_FPGA)-B91C1C?style=flat-square) ![RISC](https://img.shields.io/badge/32--Bit_RISC_%26_ALU_Microarchitecture-0F172A?style=flat-square) ![STA](https://img.shields.io/badge/RTL_Testbench_%26_Static_Timing_(STA)-1E293B?style=flat-square) |
-| **Embedded & Bare-Metal** | ![C](https://img.shields.io/badge/Embedded_C_(C99/C11)-00599C?style=flat-square&logo=c&logoColor=white) ![ARM](https://img.shields.io/badge/ARM_Cortex--M3-0091BD?style=flat-square&logo=arm&logoColor=white) ![STM32](https://img.shields.io/badge/STM32F103-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white) ![CMSIS](https://img.shields.io/badge/CMSIS_Register--Level-0F172A?style=flat-square) ![Buses](https://img.shields.io/badge/I2C_%7C_UART_%7C_TIM_PWM-059669?style=flat-square) |
-| **Analog EDA & Control** | ![LTspice](https://img.shields.io/badge/LTspice_(Analog_Devices)-B91C1C?style=flat-square) ![PSpice](https://img.shields.io/badge/Cadence_PSpice-DC2626?style=flat-square) ![Altium](https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white) ![Kalman](https://img.shields.io/badge/Discrete_Kalman_Filter-D97706?style=flat-square) ![FSM](https://img.shields.io/badge/Finite_State_Machines-D97706?style=flat-square) |
-| **Build Systems & Edge ML** | ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white) ![Ninja](https://img.shields.io/badge/Ninja_Build-1E293B?style=flat-square) ![GCC](https://img.shields.io/badge/arm--none--eabi--gcc-475569?style=flat-square&logo=gnu&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy_%26_Pandas-013243?style=flat-square&logo=numpy&logoColor=white) ![LaTeX](https://img.shields.io/badge/XeLaTeX_%2F_TikZ-008080?style=flat-square&logo=latex&logoColor=white) |
+| **Digital RTL & FPGA** | ![Verilog](https://img.shields.io/badge/Verilog_HDL_(IEEE_1364)-0284C7?style=flat-square) ![Vivado](https://img.shields.io/badge/Xilinx_Vivado_(Artix--7_FPGA)-B91C1C?style=flat-square) ![iverilog](https://img.shields.io/badge/Icarus_Verilog_CI-0F172A?style=flat-square) ![STA](https://img.shields.io/badge/Static_Timing_Analysis_(STA)-1E293B?style=flat-square) |
+| **PCB, RF & Circuit EDA** | ![Altium](https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white) ![RF](https://img.shields.io/badge/2.4_GHz_50Ω_CPWG_%26_Pi--Matching-059669?style=flat-square) ![LTspice](https://img.shields.io/badge/LTspice_%26_PSpice-B91C1C?style=flat-square) ![FDM](https://img.shields.io/badge/2D_FDM_Laplace_EM_Solver_(SciPy)-0284C7?style=flat-square) |
+| **Embedded SoCs & RTOS** | ![C](https://img.shields.io/badge/Embedded_C_(C99/C11)-00599C?style=flat-square&logo=c&logoColor=white) ![nRF](https://img.shields.io/badge/Nordic_nRF54L15_(Cortex--M33)-00A9CE?style=flat-square) ![STM32](https://img.shields.io/badge/STM32F103_(Cortex--M3_%2F_CMSIS)-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white) ![Zephyr](https://img.shields.io/badge/Zephyr_RTOS_%2F_NCS-7C3AED?style=flat-square) ![Buses](https://img.shields.io/badge/BLE_5.4_%7C_I2C_%7C_UART_%7C_PWM-059669?style=flat-square) |
+| **Control, ML & Toolchains** | ![Kalman](https://img.shields.io/badge/Discrete_Kalman_Filter-D97706?style=flat-square) ![CMake](https://img.shields.io/badge/CMake_%2B_Ninja_%2B_GCC_ARM-064F8C?style=flat-square&logo=cmake&logoColor=white) ![Python](https://img.shields.io/badge/Python_(NumPy_%2F_SciPy_%2F_Pandas)-3776AB?style=flat-square&logo=python&logoColor=white) ![LaTeX](https://img.shields.io/badge/XeLaTeX_%2F_TikZ-008080?style=flat-square&logo=latex&logoColor=white) |
 
 <img src="./assets/section-divider.svg" width="100%" alt="PCB Bus Divider" />
 
-## `03 //` Selected Engineering & Academic Repositories
+## `03 //` Flagship Engineering Projects
 
-| Repository | Domain | System Architecture & Technical Contributions | Stack |
+| Flagship Repository | Engineering Pillar | Architecture, Verification & Quantitative Metrics | Core Stack |
 | :--- | :--- | :--- | :--- |
-| **[`RISC-CPU-BTL-HDL`](https://github.com/phucphamdo/RISC-CPU-BTL-HDL)** | **Digital RTL & FPGA Design** | **32-bit accumulator-based RISC microprocessor & 15-opcode combinational ALU** in Verilog HDL. Features 8-state hardwired FSM controller, shared tri-state bus, unit/system testbenches, and **Xilinx Vivado Artix-7 (`Arty Z7`)** synthesis (`232` LUTs, `55` FFs, **`TNS = 0.000 ns`**). | `Verilog HDL` `Vivado` `Artix-7 FPGA` `RTL/STA` |
-| **[`Controlling-Robot-Car`](https://github.com/phucphamdo/Controlling-Robot-Car)** | **Embedded Control & Sensor Fusion** | Dual-MCU wireless gesture-controlled 4WD vehicle. Implements a **2-state discrete Kalman filter** on 6-DoF `MPU6050` IMU data, **quadratic deadzone control law**, `HC-05` Bluetooth UART telemetry framing, and **4-channel TIM PWM Adaptive Curvature Drive**. | `STM32F103` `Embedded C` `Kalman` `I2C/UART/PWM` |
-| **[`i2c_demo_baremetal`](https://github.com/phucphamdo/i2c_demo_baremetal)** | **Bare-Metal MCU Firmware** | Direct register-level firmware on **ARM Cortex-M3** (`72 MHz` SYSCLK, zero HAL dependency). Features custom `I2C1` master driver (`100 kHz`), bus address scanner, `USART1` (`115200` baud) float logger, custom linker script (`STM32F103XX_FLASH.ld`), and `AHT20` 20-bit sensor decoding. | `CMSIS` `Bare-Metal C` `ASM` `CMake` |
-| **[`BTL_CO2104`](https://github.com/phucphamdo/BTL_CO2104)** | **Circuit Simulation & EDA** | Complete 6-laboratory **LTspice Circuit Simulation Manual & Verification Suite** for *CO2103 Electric & Electronic Circuits* at HCMUT. Includes **72+ verified `.asc` schematics** (DC, Diode, BJT, Op-Amp, JFET/MOSFET), reference solutions, and PowerShell audit scripts. | `LTspice` `SPICE` `XeLaTeX` `PowerShell` |
-| **[`logbook_source`](https://github.com/phucphamdo/logbook_source)** | **Semiconductors & PCB Design** | Six-volume laboratory monograph series on **Electronic Device Components**: PSpice circuit analysis, diode/BJT/FET semiconductor characterization, operational amplifier topologies, and **Altium Designer** schematic/PCB workflows. | `PSpice` `Altium` `XeLaTeX` `LuaLaTeX` |
-| **[`mliot-embeddedc-2026-hw`](https://github.com/phucphamdo/mliot-embeddedc-2026-hw)** | **Firmware Architecture & CLI Build** | Structured Embedded C engineering portfolio at **MLIoT Lab**: industrial furnace **FSM** & `volatile`/bitwise register safety, 16-bit union/bit-field memory layout, headless **CMake + Ninja + `STM32_Programmer_CLI`** automation, and STM32 GPIO matrix keypad scanning. | `Embedded C` `STM32` `CMake` `Ninja` |
-| **[`mliot-pyml-2026-hw`](https://github.com/phucphamdo/mliot-pyml-2026-hw)** | **Numerical Optimization & ML** | First-principles implementation of **Gradient Descent** numerical optimization, exploratory data analysis (EDA) on multivariate datasets with `NumPy`/`Pandas`, and supervised classification pipelines at **MLIoT Lab**. | `Python` `NumPy` `Pandas` `Jupyter` |
+| **[`RISC-CPU-BTL-HDL`](https://github.com/phucphamdo/RISC-CPU-BTL-HDL)** | **Digital RTL & FPGA Microarchitecture** | **32-bit accumulator RISC microprocessor & 15-opcode combinational ALU** in Verilog HDL. Includes 8-state hardwired FSM controller, custom **two-pass Python assembler (`risc32_asm.py`)**, self-checking Icarus Verilog CI, and **Xilinx Artix-7 (`Arty Z7-20`)** synthesis (`232` LUTs, `55` FFs, **`TNS = 0.000 ns`**). | `Verilog HDL` `Vivado` `Artix-7` `Python` |
+| **[`BLE_Env_Node_nRF54L15`](https://github.com/phucphamdo/BLE_Env_Node_nRF54L15)** | **2.4 GHz RF PCB & BLE SoC Co-Design** | Custom **2-layer FR-4 hardware node (`25.4×39.0 mm`, `0` DRC violations)** in Altium Designer using **Nordic `nRF54L15-QFAA`** + **Bosch `BME280`** on a CR2032 cell (**`4.54-yr` autonomy**). Features **`50.18 Ω` CPWG RF feedline (`VSWR 1.004:1`)** cross-verified via 2D FDM Laplace EM solver, full Gerber/DFM outputs, and **Zephyr RTOS BLE ESS (`0x181A`)** firmware. | `Altium` `nRF54L15` `2D FDM EM` `Zephyr` |
+| **[`Controlling-Robot-Car`](https://github.com/phucphamdo/Controlling-Robot-Car)** | **Embedded Control & Sensor Fusion** | Dual-`STM32F103C8T6` wireless gesture-controlled 4WD robot. Implements a **200 Hz 2-state discrete Kalman filter** on 6-DoF `MPU6050` IMU (**`+18.39 dB` noise attenuation**, `< 0.06°` steady-state error), **quadratic deadzone control law**, `HC-05` UART framing, **4-channel TIM PWM curvature drive**, and GCC C99 SIL CI tests. | `STM32F103` `Embedded C` `Kalman` `SIL CI` |
+| **[`BTL_CO2104`](https://github.com/phucphamdo/BTL_CO2104)** | **Analog Circuits & Automated SPICE QA** | Complete 6-laboratory **LTspice Circuit Simulation Manual & Verification Suite** for *CO2103 Electric & Electronic Circuits* at HCMUT. Ships **89+ verified `.asc` schematics** (DC, Diode, BJT, Op-Amp, JFET/MOSFET), closed-form reference derivations, and automated Python SPICE netlist static QA CI. | `LTspice` `SPICE` `Python QA` `XeLaTeX` |
+
+> **Additional Engineering Repositories:**
+> - **[`i2c_demo_baremetal`](https://github.com/phucphamdo/i2c_demo_baremetal)** — Zero-HAL register-level **CMSIS** firmware (`I2C1` master, bus scanner, `USART1` telemetry & `AHT20` 20-bit sensor) on `STM32F103` @ `72 MHz`.
+> - **[`logbook_source`](https://github.com/phucphamdo/logbook_source)** — Six-volume laboratory monograph series on **Cadence PSpice** semiconductor device characterization & **Altium Designer** PCB workflows.
+> - **[`MLIoT-Engineering-2026`](https://github.com/phucphamdo/MLIoT-Engineering-2026)** — Unified coursework archive at **MLIoT Lab** combining **Embedded C Firmware / Headless CMake-Ninja Toolchains** and **First-Principles Gradient Descent & Python ML**.
 
 <img src="./assets/section-divider.svg" width="100%" alt="PCB Bus Divider" />
-
-## `04 //` Engineering Methodology
-
-```text
-[ Analytical & RTL Spec ] ──► [ Vivado STA / SPICE Simulation ] ──► [ FPGA Bitstream & Bare-Metal C ] ──► [ Silicon & Hardware Validation ]
-  ISA · KVL/KCL · Kinematics     Verilog TB · LTspice · Python         Artix-7 · STM32F103 · CMake          Waveform · Logic Analyzer · UART
-```
 
 <div align="center">
   <sub>Designed &amp; maintained by <b>Phạm Đỗ Hồng Phúc</b> · Faculty of Computer Science &amp; Engineering, HCMUT (VNU-HCM)</sub>
