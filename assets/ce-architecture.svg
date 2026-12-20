@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B1527"/>
+      <stop offset="100%" stop-color="#060C17"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+    .bus-flow {
+      stroke-dasharray: 8 18;
+      animation: flowRight 2.4s linear infinite;
+    }
+    @keyframes flowRight {
+      from { stroke-dashoffset: 52; }
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <rect width="1200" height="220" rx="12" fill="#050A14" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="28" y="28" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="1.5" class="mono">SYSTEM ARCHITECTURE // 4-LAYER COMPUTER ENGINEERING COMPETENCY STACK</text>
+  <line x1="28" y1="38" x2="1172" y2="38" stroke="#1E293B" stroke-width="1"/>
+
+  <line x1="292" y1="126" x2="322" y2="126" stroke="#00E5FF" stroke-width="2.2" class="bus-flow"/>
+  <line x1="586" y1="126" x2="616" y2="126" stroke="#10B981" stroke-width="2.2" class="bus-flow"/>
+  <line x1="880" y1="126" x2="910" y2="126" stroke="#F59E0B" stroke-width="2.2" class="bus-flow"/>
+
+  <!-- LAYER 1: RTL, FPGA & Analog EDA -->
+  <g transform="translate(26, 54)">
+    <rect width="266" height="146" rx="9" fill="url(#cardBg)" stroke="#0284C7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="266" height="4" rx="2" fill="#00E5FF"/>
+    <text x="16" y="26" fill="#00E5FF" font-size="10.5" font-weight="700" class="mono">L1 // RTL, FPGA &amp; EDA</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="14.5" font-weight="700" class="sans">Digital IC &amp; Circuit Design</text>
+    <text x="16" y="72" fill="#94A3B8" font-size="11.3" class="sans">• Verilog HDL (32b RISC CPU &amp; ALU)</text>
+    <text x="16" y="92" fill="#94A3B8" font-size="11.3" class="sans">• Xilinx Vivado STA (Artix-7 FPGA)</text>
+    <text x="16" y="112" fill="#94A3B8" font-size="11.3" class="sans">• LTspice, PSpice &amp; Altium PCB</text>
+    <text x="16" y="132" fill="#38BDF8" font-size="10.3" class="mono">RTL Synthesis &amp; SPICE Verif</text>
+  </g>
+
+  <!-- LAYER 2: Bare-Metal & MCU -->
+  <g transform="translate(320, 54)">
+    <rect width="266" height="146" rx="9" fill="url(#cardBg)" stroke="#059669" stroke-width="1.2"/>
+    <rect x="0" y="0" width="266" height="4" rx="2" fill="#10B981"/>
+    <text x="16" y="26" fill="#34D399" font-size="10.5" font-weight="700" class="mono">L2 // BARE-METAL &amp; MCU</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="14.5" font-weight="700" class="sans">Embedded Firmware (ARM)</text>
+    <text x="16" y="72" fill="#94A3B8" font-size="11.3" class="sans">• STM32F103 (ARM Cortex-M3, 72MHz)</text>
+    <text x="16" y="92" fill="#94A3B8" font-size="11.3" class="sans">• Direct Register / CMSIS &amp; HAL/LL</text>
+    <text x="16" y="112" fill="#94A3B8" font-size="11.3" class="sans">• I2C, USART, TIM/PWM, GPIO, Linker .ld</text>
+    <text x="16" y="132" fill="#34D399" font-size="10.3" class="mono">Deterministic Memory-Safe C</text>
+  </g>
+
+  <!-- LAYER 3: Control & Signal Processing -->
+  <g transform="translate(614, 54)">
+    <rect width="266" height="146" rx="9" fill="url(#cardBg)" stroke="#D97706" stroke-width="1.2"/>
+    <rect x="0" y="0" width="266" height="4" rx="2" fill="#F59E0B"/>
+    <text x="16" y="26" fill="#FBBF24" font-size="10.5" font-weight="700" class="mono">L3 // CONTROL &amp; DSP</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="14.5" font-weight="700" class="sans">Sensor Fusion &amp; Kinematics</text>
+    <text x="16" y="72" fill="#94A3B8" font-size="11.3" class="sans">• 2-State Discrete Kalman Filtering</text>
+    <text x="16" y="92" fill="#94A3B8" font-size="11.3" class="sans">• 6-DoF IMU Attitude (MPU6050)</text>
+    <text x="16" y="112" fill="#94A3B8" font-size="11.3" class="sans">• Finite State Machines &amp; Drive Laws</text>
+    <text x="16" y="132" fill="#FBBF24" font-size="10.3" class="mono">Real-Time Closed-Loop Control</text>
+  </g>
+
+  <!-- LAYER 4: Edge AI & Dev Tooling -->
+  <g transform="translate(908, 54)">
+    <rect width="266" height="146" rx="9" fill="url(#cardBg)" stroke="#7C3AED" stroke-width="1.2"/>
+    <rect x="0" y="0" width="266" height="4" rx="2" fill="#A78BFA"/>
+    <text x="16" y="26" fill="#C4B5FD" font-size="10.5" font-weight="700" class="mono">L4 // EDGE ML &amp; TOOLCHAINS</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="14.5" font-weight="700" class="sans">Algorithms &amp; Build Automation</text>
+    <text x="16" y="72" fill="#94A3B8" font-size="11.3" class="sans">• Python, NumPy, Pandas, Optimization</text>
+    <text x="16" y="92" fill="#94A3B8" font-size="11.3" class="sans">• CMake + Ninja + arm-none-eabi-gcc</text>
+    <text x="16" y="112" fill="#94A3B8" font-size="11.3" class="sans">• XeLaTeX / TikZ Academic Publishing</text>
+    <text x="16" y="132" fill="#C4B5FD" font-size="10.3" class="mono">Reproducible CLI Engineering</text>
+  </g>
+</svg>
