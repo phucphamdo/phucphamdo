@@ -16,7 +16,7 @@
 ## `01 //` Engineering Profile
 
 <div align="center">
-  <img src="./assets/future-holo-cover.jpg" width="100%" alt="Futuristic Quantum Silicon & Photonic Interconnect Hardware Visual" />
+  <img src="./assets/future-holo-cover-anim.svg" width="100%" alt="Live Animated Futuristic Quantum Silicon & Photonic Interconnect Artwork" />
 </div>
 
 <br/>
