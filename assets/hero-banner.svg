@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A14"/>
+      <stop offset="50%" stop-color="#0A1426"/>
+      <stop offset="100%" stop-color="#07101E"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050A14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="18%" cy="20%" r="38%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#050A14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="chipBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#162238"/>
+      <stop offset="100%" stop-color="#0B1322"/>
+    </linearGradient>
+    <pattern id="edaGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E3A5F" stroke-width="0.55" stroke-opacity="0.32"/>
+      <circle cx="0" cy="0" r="0.8" fill="#38BDF8" fill-opacity="0.22"/>
+    </pattern>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+    .trace-flow-cyan {
+      stroke-dasharray: 18 190;
+      animation: pulseFlow 4.2s linear infinite;
+    }
+    .trace-flow-green {
+      stroke-dasharray: 14 210;
+      animation: pulseFlow 5.0s linear infinite;
+      animation-delay: -1.6s;
+    }
+    .trace-flow-amber {
+      stroke-dasharray: 12 240;
+      animation: pulseFlow 5.8s linear infinite;
+      animation-delay: -3.1s;
+    }
+    .wave-flow {
+      stroke-dasharray: 320;
+      stroke-dashoffset: 320;
+      animation: drawWave 3.6s ease-in-out infinite alternate;
+    }
+    .cursor-blink {
+      animation: blink 1.1s step-end infinite;
+    }
+    .led-pulse {
+      animation: ledBreath 2.2s ease-in-out infinite;
+    }
+    @keyframes pulseFlow {
+      from { stroke-dashoffset: 220; }
+      to { stroke-dashoffset: -220; }
+    }
+    @keyframes drawWave {
+      0% { stroke-dashoffset: 180; opacity: 0.75; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    @keyframes ledBreath {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <rect width="1200" height="340" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="340" rx="14" fill="url(#edaGrid)"/>
+  <rect width="1200" height="340" rx="14" fill="url(#glowCyan)"/>
+  <rect width="1200" height="340" rx="14" fill="url(#glowEmerald)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="13" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <rect x="0" y="0" width="1200" height="3" fill="url(#accentBar)"/>
+  <line x1="28" y1="34" x2="1172" y2="34" stroke="#1E293B" stroke-width="1"/>
+  <line x1="28" y1="308" x2="1172" y2="308" stroke="#1E293B" stroke-width="1"/>
+
+  <circle cx="40" cy="19" r="4" fill="#10B981" class="led-pulse"/>
+  <text x="52" y="23" fill="#64748B" font-size="10.3" letter-spacing="1.2" class="mono">SYS_ONLINE // RTL: VERILOG 32B RISC (ARTIX-7) // RF_PCB: nRF54L15 50Ω CPWG // MCU: STM32 CORTEX-M3 // EDA: ALTIUM &amp; LTSPICE</text>
+  <text x="1168" y="23" text-anchor="end" fill="#38BDF8" font-size="10.5" letter-spacing="1.2" class="mono">HCMUT · VNU-HCM [CE]</text>
+
+  <!-- Animated 45-Degree Differential Pair PCB Bus Traces -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 0 272 L 120 272 L 154 238 L 360 238 L 392 270 L 690 270 L 732 228 L 818 228" stroke="#132946" stroke-width="2"/>
+    <path d="M 0 280 L 124 280 L 158 246 L 356 246 L 388 278 L 694 278 L 736 236 L 818 236" stroke="#132946" stroke-width="2"/>
+    <path d="M 590 34 L 626 70 L 770 70 L 804 104 L 855 104" stroke="#132946" stroke-width="1.8"/>
+    <path d="M 602 34 L 634 62 L 774 62 L 808 96 L 855 96" stroke="#132946" stroke-width="1.8"/>
+    <path d="M 1035 120 L 1085 120 L 1112 93 L 1200 93" stroke="#132946" stroke-width="1.8"/>
+    <path d="M 1035 130 L 1089 130 L 1116 103 L 1200 103" stroke="#132946" stroke-width="1.8"/>
+
+    <path d="M 0 272 L 120 272 L 154 238 L 360 238 L 392 270 L 690 270 L 732 228 L 818 228" stroke="#00E5FF" stroke-width="2.2" class="trace-flow-cyan" filter="url(#neonGlow)"/>
+    <path d="M 590 34 L 626 70 L 770 70 L 804 104 L 855 104" stroke="#10B981" stroke-width="2.2" class="trace-flow-green" filter="url(#neonGlow)"/>
+    <path d="M 1035 120 L 1085 120 L 1112 93 L 1200 93" stroke="#F59E0B" stroke-width="2" class="trace-flow-amber"/>
+  </g>
+
+  <g fill="#0A1426" stroke="#38BDF8" stroke-width="1.5">
+    <circle cx="154" cy="238" r="3.2"/>
+    <circle cx="360" cy="238" r="3.2"/>
+    <circle cx="732" cy="228" r="3.2"/>
+    <circle cx="626" cy="70" r="3"/>
+    <circle cx="770" cy="70" r="3"/>
+    <circle cx="1085" cy="120" r="3"/>
+  </g>
+
+  <!-- LEFT SECTION: IDENTITY & TERMINAL -->
+  <rect x="44" y="54" width="564" height="26" rx="13" fill="#0D1F38" stroke="#0284C7" stroke-width="1"/>
+  <circle cx="60" cy="67" r="3.8" fill="#00E5FF" class="led-pulse"/>
+  <text x="73" y="71" fill="#7DD3FC" font-size="10.6" font-weight="600" letter-spacing="1.2" class="mono">COMPUTER ENGINEERING · DIGITAL RTL · RF PCB DESIGN · EMBEDDED FIRMWARE</text>
+
+  <text x="44" y="128" fill="#F8FAFC" font-size="40" font-weight="800" letter-spacing="0.8" class="sans">PHẠM ĐỖ HỒNG PHÚC</text>
+
+  <text x="44" y="160" fill="#94A3B8" font-size="15.5" font-weight="500" class="sans">
+    Faculty of Computer Science &amp; Engineering · <tspan fill="#38BDF8" font-weight="600">HCMUT (VNU-HCM)</tspan>
+  </text>
+  <text x="44" y="184" fill="#CBD5E1" font-size="14" class="sans">
+    Hardware, RTL &amp; Embedded Systems Researcher @ <tspan fill="#34D399" font-weight="600">Machine Learning &amp; IoT Lab (MLIoT Lab)</tspan>
+  </text>
+
+  <!-- 4 Flagship Pillar Pills -->
+  <g transform="translate(44, 202)" class="mono" font-size="10.6">
+    <rect x="0" y="0" width="164" height="24" rx="5" fill="#0F172A" stroke="#334155"/>
+    <text x="82" y="16" text-anchor="middle" fill="#00E5FF">Verilog RISC &amp; FPGA</text>
+
+    <rect x="174" y="0" width="176" height="24" rx="5" fill="#0F172A" stroke="#334155"/>
+    <text x="262" y="16" text-anchor="middle" fill="#34D399">nRF54L15 2.4GHz PCB</text>
+
+    <rect x="360" y="0" width="168" height="24" rx="5" fill="#0F172A" stroke="#334155"/>
+    <text x="444" y="16" text-anchor="middle" fill="#FBBF24">STM32 &amp; Kalman DSP</text>
+
+    <rect x="538" y="0" width="152" height="24" rx="5" fill="#0F172A" stroke="#334155"/>
+    <text x="614" y="16" text-anchor="middle" fill="#A78BFA">LTspice &amp; Altium</text>
+  </g>
+
+  <rect x="44" y="252" width="690" height="36" rx="6" fill="#050B14" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="58" y="274" font-size="11.4" class="mono">
+    <tspan fill="#10B981" font-weight="700">phuc@hcmut-ce</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8">~/silicon</tspan><tspan fill="#94A3B8">$ iverilog ALU_levelup.v &amp;&amp; python rf_cpwg_verifier.py --verify</tspan>
+  </text>
+  <rect x="716" y="262" width="7" height="14" fill="#00E5FF" class="cursor-blink"/>
+
+  <!-- RIGHT SECTION: QFN48 / FPGA DIE & MIXED-SIGNAL OSCILLOSCOPE -->
+  <g transform="translate(835, 52)">
+    <g fill="#64748B">
+      <rect x="26" y="0" width="5" height="12" rx="1"/><rect x="38" y="0" width="5" height="12" rx="1"/>
+      <rect x="50" y="0" width="5" height="12" rx="1"/><rect x="62" y="0" width="5" height="12" rx="1"/>
+      <rect x="74" y="0" width="5" height="12" rx="1"/><rect x="86" y="0" width="5" height="12" rx="1"/>
+      <rect x="98" y="0" width="5" height="12" rx="1"/><rect x="110" y="0" width="5" height="12" rx="1"/>
+      <rect x="26" y="128" width="5" height="12" rx="1"/><rect x="38" y="128" width="5" height="12" rx="1"/>
+      <rect x="50" y="128" width="5" height="12" rx="1"/><rect x="62" y="128" width="5" height="12" rx="1"/>
+      <rect x="74" y="128" width="5" height="12" rx="1"/><rect x="86" y="128" width="5" height="12" rx="1"/>
+      <rect x="98" y="128" width="5" height="12" rx="1"/><rect x="110" y="128" width="5" height="12" rx="1"/>
+      <rect x="0" y="26" width="12" height="5" rx="1"/><rect x="0" y="38" width="12" height="5" rx="1"/>
+      <rect x="0" y="50" width="12" height="5" rx="1"/><rect x="0" y="62" width="12" height="5" rx="1"/>
+      <rect x="0" y="74" width="12" height="5" rx="1"/><rect x="0" y="86" width="12" height="5" rx="1"/>
+      <rect x="0" y="98" width="12" height="5" rx="1"/><rect x="0" y="110" width="12" height="5" rx="1"/>
+      <rect x="128" y="26" width="12" height="5" rx="1"/><rect x="128" y="38" width="12" height="5" rx="1"/>
+      <rect x="128" y="50" width="12" height="5" rx="1"/><rect x="128" y="62" width="12" height="5" rx="1"/>
+      <rect x="128" y="74" width="12" height="5" rx="1"/><rect x="128" y="86" width="12" height="5" rx="1"/>
+      <rect x="128" y="98" width="12" height="5" rx="1"/><rect x="128" y="110" width="12" height="5" rx="1"/>
+    </g>
+
+    <rect x="12" y="12" width="116" height="116" rx="8" fill="url(#chipBody)" stroke="#38BDF8" stroke-width="1.5"/>
+    <rect x="22" y="22" width="96" height="96" rx="4" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="4 3"/>
+    <circle cx="28" cy="28" r="4" fill="#00E5FF" class="led-pulse"/>
+
+    <text x="70" y="54" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="700" class="mono">nRF54L15 · RISC</text>
+    <text x="70" y="70" text-anchor="middle" fill="#38BDF8" font-size="9" class="mono">ARTIX-7 · STM32</text>
+    <line x1="32" y1="79" x2="108" y2="79" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="70" y="93" text-anchor="middle" fill="#34D399" font-size="8.4" class="mono">50.18Ω CPWG · RTL</text>
+    <text x="70" y="107" text-anchor="middle" fill="#64748B" font-size="8" class="mono">TNS: 0.000ns // CE</text>
+  </g>
+
+  <g transform="translate(996, 56)">
+    <rect x="0" y="0" width="168" height="132" rx="8" fill="#050B14" stroke="#1E3A5F" stroke-width="1.3"/>
+    <rect x="0" y="0" width="168" height="22" rx="8" fill="#0D1B2E"/>
+    <text x="10" y="14" fill="#7DD3FC" font-size="9" font-weight="700" class="mono">DSO // RF &amp; RTL WAVE</text>
+    <circle cx="154" cy="11" r="3" fill="#10B981" class="led-pulse"/>
+
+    <line x1="8" y1="56" x2="160" y2="56" stroke="#1E293B" stroke-width="0.7" stroke-dasharray="2 2"/>
+    <line x1="8" y1="96" x2="160" y2="96" stroke="#1E293B" stroke-width="0.7" stroke-dasharray="2 2"/>
+    <line x1="84" y1="26" x2="84" y2="124" stroke="#1E293B" stroke-width="0.7" stroke-dasharray="2 2"/>
+
+    <text x="10" y="36" fill="#38BDF8" font-size="8" class="mono">CH1: 2.4GHz / KALMAN</text>
+    <path d="M 10 58 Q 28 32, 46 58 T 82 58 T 118 58 T 156 58" fill="none" stroke="#00E5FF" stroke-width="1.8" class="wave-flow"/>
+
+    <text x="10" y="82" fill="#34D399" font-size="8" class="mono">CH2: ALU_CLK / PWM</text>
+    <path d="M 10 112 L 10 92 L 28 92 L 28 112 L 46 112 L 46 92 L 64 92 L 64 112 L 82 112 L 82 92 L 100 92 L 100 112 L 118 112 L 118 92 L 136 92 L 136 112 L 158 112" fill="none" stroke="#10B981" stroke-width="1.6"/>
+  </g>
+
+  <g transform="translate(835, 206)" class="mono">
+    <rect x="0" y="0" width="329" height="82" rx="8" fill="#070F1D" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="14" y="20" fill="#64748B" font-size="9.5">VERIFIED_METRICS // SILICON-TO-FIRMWARE</text>
+    <line x1="14" y1="27" x2="315" y2="27" stroke="#1E293B" stroke-width="1"/>
+
+    <text x="14" y="44" fill="#94A3B8" font-size="9.6">RTL_FPGA :</text>
+    <text x="86" y="44" fill="#00E5FF" font-size="9.6">32b RISC + 15-Op ALU (TNS 0.0ns)</text>
+
+    <text x="14" y="60" fill="#94A3B8" font-size="9.6">RF_PCB   :</text>
+    <text x="86" y="60" fill="#34D399" font-size="9.6">nRF54L15 50.18Ω CPWG (VSWR 1.004)</text>
+
+    <text x="14" y="76" fill="#94A3B8" font-size="9.6">CTRL_SIM :</text>
+    <text x="86" y="76" fill="#FBBF24" font-size="9.6">Kalman +18.4dB · 89+ SPICE .asc</text>
+  </g>
+
+  <text x="44" y="325" fill="#475569" font-size="10" letter-spacing="1.1" class="mono">github.com/phucphamdo  //  phuc.phamdo2510@hcmut.edu.vn</text>
+  <text x="1168" y="325" text-anchor="end" fill="#475569" font-size="10" letter-spacing="1.1" class="mono">HO CHI MINH CITY, VIETNAM · 10.7721° N, 106.6579° E</text>
+</svg>
