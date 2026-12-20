@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- PCB-style traces on the right -->
+  <g fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75">
+    <path id="t1" d="M700 60 H820 L850 90 H1000 L1030 60 H1160"/>
+    <path id="t2" d="M740 130 H900 L930 160 H1080 L1110 130 H1190"/>
+    <path id="t3" d="M680 200 H780 L810 170 H960 L990 200 H1130"/>
+  </g>
+  <g fill="#0f172a" stroke="#2dd4bf" stroke-width="2">
+    <circle cx="700" cy="60" r="5"/><circle cx="740" cy="130" r="5"/><circle cx="680" cy="200" r="5"/>
+    <circle cx="1160" cy="60" r="5"/><circle cx="1190" cy="130" r="5"/><circle cx="1130" cy="200" r="5"/>
+  </g>
+  <circle r="4" fill="#f8fafc"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#t1"/></animateMotion></circle>
+  <circle r="4" fill="#f8fafc"><animateMotion dur="6.5s" repeatCount="indefinite"><mpath href="#t2"/></animateMotion></circle>
+  <circle r="4" fill="#f8fafc"><animateMotion dur="5.8s" repeatCount="indefinite"><mpath href="#t3"/></animateMotion></circle>
+
+  <text x="60" y="110" font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#2dd4bf">$ whoami</text>
+  <text x="60" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="46" font-weight="600" fill="#f8fafc">Phạm Đỗ Hồng Phúc</text>
+  <text x="60" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#94a3b8">Computer Engineering @ HCMUT · digital design, embedded, PCB</text>
+  <rect x="60" y="214" width="12" height="22" fill="#2dd4bf">
+    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>
